@@ -4,7 +4,7 @@
 from telebot import TeleBot, types
 import random
 
-bot = TeleBot("8655468412:AAHp8T0oJilFVFIwp3HjQcrsP8a9II_YPtc")
+bot = TeleBot("[insert_your_token]")
 
 # ===== ХРАНИЛИЩЕ ЦИТАТ =====
 quotes = {
